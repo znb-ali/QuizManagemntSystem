@@ -1,0 +1,50 @@
+What is the capital of Pakistan?|Karachi|Lahore|Islamabad|Quetta|C
+Which is the largest planet in our solar system?|Earth|Jupiter|Mars|Venus|B
+How many days are there in a week?|5|6|7|8|C
+Which animal is known as the King of the Jungle?|Tiger|Lion|Elephant|Leopard|B
+What is the national language of Pakistan?|English|Punjabi|Urdu|Sindhi|C
+Which is the fastest land animal?|Lion|Horse|Cheetah|Deer|C
+How many months are there in a year?|10|11|12|13|C
+Which country is famous for the Eiffel Tower?|Italy|France|Germany|Spain|B
+What is the capital of Saudi Arabia?|Jeddah|Makkah|Riyadh|Madina|C
+Which bird is known for its beautiful feathers?|Crow|Peacock|Eagle|Parrot|B
+How many colours are there in a rainbow?|5|6|7|8|C
+Which is the smallest continent?|Asia|Europe|Australia|Africa|C
+What is the national animal of Pakistan?|Lion|Markhor|Tiger|Deer|B
+Which is the largest mammal in the world?|Elephant|Giraffe|Blue Whale|Shark|C
+Which planet is closest to the Sun?|Earth|Mars|Mercury|Jupiter|C
+What is the capital of Turkey?|Istanbul|Ankara|Izmir|Antalya|B
+Which festival is celebrated after Ramadan?|Eid-ul-Adha|Eid-ul-Fitr|Ashura|Milad-un-Nabi|B
+How many players are there in a cricket team?|9|10|11|12|C
+Which sport is played at Wimbledon?|Football|Cricket|Tennis|Hockey|C
+What is the national flower of Pakistan?|Rose|Jasmine|Sunflower|Tulip|B
+Which is the largest country in the world by area?|China|USA|Canada|Russia|D
+What is the capital of Japan?|Beijing|Tokyo|Seoul|Bangkok|B
+Which ocean is the largest?|Atlantic|Indian|Pacific|Arctic|C
+How many hours are there in a day?|12|18|24|36|C
+Which animal is known as the Ship of the Desert?|Horse|Camel|Donkey|Elephant|B
+Which is the national sport of Pakistan?|Cricket|Football|Hockey|Tennis|C
+What is the currency of Pakistan?|Dollar|Rupee|Riyal|Dinar|B
+Which country is known as the Land of the Rising Sun?|China|Japan|Thailand|Korea|B
+Which is the tallest mountain in the world?|K2|Mount Everest|Nanga Parbat|Kilimanjaro|B
+How many legs does a spider have?|6|8|10|12|B
+Which month has 28 or 29 days?|January|February|March|April|B
+What is the capital of China?|Shanghai|Beijing|Hong Kong|Wuhan|B
+Which gas do humans need to breathe?|Carbon dioxide|Nitrogen|Oxygen|Hydrogen|C
+Which is the hardest natural substance?|Gold|Iron|Diamond|Silver|C
+What is the opposite of north?|East|West|South|North-East|C
+Which country gifted the Statue of Liberty to the USA?|France|Germany|Italy|Canada|A
+How many sides does a triangle have?|2|3|4|5|B
+Which is the nearest star to Earth?|Moon|Sun|Sirius|Mars|B
+What is the capital of the United Kingdom?|Manchester|London|Liverpool|Birmingham|B
+Which animal gives us wool?|Cow|Goat|Sheep|Horse|C
+Which is the largest desert in the world?|Sahara|Gobi|Antarctic Desert|Arabian Desert|C
+Which day comes after Friday?|Thursday|Saturday|Sunday|Monday|B
+What is the national bird of Pakistan?|Eagle|Chukar|Peacock|Parrot|B
+Which organ helps us to see?|Ears|Nose|Eyes|Tongue|C
+Which country is famous for pyramids?|Pakistan|Egypt|Japan|Brazil|B
+How many zeros are there in one thousand?|2|3|4|5|B
+Which is the largest organ of the human body?|Heart|Brain|Skin|Liver|C
+Which season comes after winter?|Autumn|Summer|Spring|Winter|C
+What is the capital of Bangladesh?|Dhaka|Chittagong|Kathmandu|Colombo|A
+Which instrument is used to measure temperature?|Barometer|Thermometer|Compass|Ruler|B
