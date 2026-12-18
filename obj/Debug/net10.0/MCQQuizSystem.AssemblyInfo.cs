@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MCQQuizSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ef05611e2e7460de8ef3cc9273aaf40121c0800")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+34835dfefb236d5a18867cab759506ba306811be")]
 [assembly: System.Reflection.AssemblyProductAttribute("MCQQuizSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MCQQuizSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
